@@ -1,0 +1,313 @@
+{
+  "evidence_type": "live_genlayer_studio_deployment",
+  "network": {
+    "name": "GenLayer Studio (Studionet)",
+    "chain_id": 61999,
+    "rpc_url": "https://studio.genlayer.com/api",
+    "explorer_base_url": "https://explorer-studio.genlayer.com"
+  },
+  "contract": {
+    "name": "ArkQuorum",
+    "source_path": "contracts/arkquorum.py",
+    "source_sha256_lf": "84a1757605949e0eacd2398282a3934b555eaa8447384e574c19d25720f16858",
+    "genvm_header": "v0.4.0",
+    "depends": "py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0",
+    "address": "0xAAEeB2De5e610e9637E3715a9873F806a1F9ed6b",
+    "explorer_contract_url": "https://explorer-studio.genlayer.com/address/0xAAEeB2De5e610e9637E3715a9873F806a1F9ed6b",
+    "governor": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f",
+    "custodian_1": "0xb667a186714465Bc5F5D1f46bF34b98B6A0870E5",
+    "custodian_2": "0xc33b50d0Ef285285cB0cB8185ABBE283B0C35C81"
+  },
+  "transactions": [
+    {
+      "step": "deploy",
+      "action": "Deploy ArkQuorum contract",
+      "sender": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f",
+      "tx_hash": "0x0c8fca5e1d080882cef7b674b496a5832bfed622e9678ab1f0061b7ca7feb488",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x0c8fca5e1d080882cef7b674b496a5832bfed622e9678ab1f0061b7ca7feb488",
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "create_vault_policy_1",
+      "action": "create_vault_policy('l2-state-archive', 2, True, 120, 48)",
+      "sender": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f",
+      "tx_hash": "0x0d4198b626916ad2328346faafd14524cdc4cfe11bd33b73ef4721116539c242",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x0d4198b626916ad2328346faafd14524cdc4cfe11bd33b73ef4721116539c242",
+      "return_value": 1,
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "enroll_seat_1_cloudflare_d1_paid",
+      "action": "enroll_custodian_seat(1, 'cloudflare_d1', 'paid', 360)",
+      "sender": "0xb667a186714465Bc5F5D1f46bF34b98B6A0870E5",
+      "tx_hash": "0xaa9d9d3880f3593d172b86c96c75bd7281c78015c5b30793cc974f17965ba49d",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xaa9d9d3880f3593d172b86c96c75bd7281c78015c5b30793cc974f17965ba49d",
+      "return_value": 1,
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "attest_seat_1_verified_eligible",
+      "action": "attest_seat(1, 1)",
+      "sender": "0xb667a186714465Bc5F5D1f46bF34b98B6A0870E5",
+      "tx_hash": "0x03de5689f503b64093097f1b8df6eb70ee8806e46777ef9c18f657ddec346002",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x03de5689f503b64093097f1b8df6eb70ee8806e46777ef9c18f657ddec346002",
+      "return_value": "VERIFIED_ELIGIBLE",
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "enroll_seat_2_render_pg_free",
+      "action": "enroll_custodian_seat(1, 'render_pg', 'free', 168)",
+      "sender": "0xc33b50d0Ef285285cB0cB8185ABBE283B0C35C81",
+      "tx_hash": "0x2709c52f8f5c77ab626fe71055290889f50a038d2f92d2f6a640509c09be589a",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x2709c52f8f5c77ab626fe71055290889f50a038d2f92d2f6a640509c09be589a",
+      "return_value": 2,
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "attest_seat_2_pitr_unsupported_rejected",
+      "action": "attest_seat(1, 2)",
+      "sender": "0xc33b50d0Ef285285cB0cB8185ABBE283B0C35C81",
+      "tx_hash": "0x1bcf33d8c7687620cd8151bfcc67f858dcf4bb055fcc980cf994d05349e91b1c",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x1bcf33d8c7687620cd8151bfcc67f858dcf4bb055fcc980cf994d05349e91b1c",
+      "return_value": "PITR_UNSUPPORTED",
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "reconfigure_seat_2_turso_scaler",
+      "action": "reconfigure_seat(1, 2, 'turso', 'scaler', 360)",
+      "sender": "0xc33b50d0Ef285285cB0cB8185ABBE283B0C35C81",
+      "tx_hash": "0x2f44b339bd20d83f09a071c0634b48258a66fa758cc508f874ba069c38ab879a",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x2f44b339bd20d83f09a071c0634b48258a66fa758cc508f874ba069c38ab879a",
+      "return_value": "UNATTESTED",
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "step": "attest_seat_2_turso_verified_quorum_active",
+      "action": "attest_seat(1, 2)",
+      "sender": "0xc33b50d0Ef285285cB0cB8185ABBE283B0C35C81",
+      "tx_hash": "0x4487b5c8f654cae9ffa3076cb819f697609cec890069ccbb5807452c051fe6a3",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x4487b5c8f654cae9ffa3076cb819f697609cec890069ccbb5807452c051fe6a3",
+      "return_value": "VERIFIED_ELIGIBLE",
+      "execution_result": "SUCCESS",
+      "consensus_result": "MAJORITY_AGREE"
+    }
+  ],
+  "verified_onchain_reads": {
+    "protocol_spec": {
+      "contract": "ArkQuorum",
+      "custodian_self_challenge_points_allowed": false,
+      "governor_self_custody_allowed": false,
+      "immutable_canonical_sources": true,
+      "max_unclear_streak": 3,
+      "policy_states": [
+        "RECRUITING",
+        "QUORUM_ACTIVE",
+        "DEGRADED_DRIFT",
+        "CLOSED"
+      ],
+      "seat_states": [
+        "UNATTESTED",
+        "ATTESTED_ACTIVE",
+        "REJECTED_POLICY",
+        "DRIFT_QUARANTINED",
+        "HALTED_UNCLEAR",
+        "RELEASED"
+      ],
+      "supported_engines": [
+        "cloudflare_d1",
+        "neon_pg",
+        "render_pg",
+        "turso"
+      ],
+      "user_supplied_urls_allowed": false,
+      "verdicts": [
+        "VERIFIED_ELIGIBLE",
+        "PITR_UNSUPPORTED",
+        "OVERCLAIMED_PLAN_CAP",
+        "WINDOW_SHORTFALL",
+        "UNCLEAR",
+        "UPSTREAM_ERROR"
+      ],
+      "version": "1.0.0",
+      "zero_user_text_in_llm_prompt": true
+    },
+    "list_canonical_engines": {
+      "count": 4,
+      "engines": {
+        "cloudflare_d1": {
+          "docs_url": "https://developers.cloudflare.com/d1/reference/time-travel/",
+          "engine_id": "cloudflare_d1",
+          "engine_name": "Cloudflare D1",
+          "tiers": {
+            "free": "Workers Free plan",
+            "paid": "Workers Paid plan"
+          }
+        },
+        "neon_pg": {
+          "docs_url": "https://neon.com/docs/postgres/backup-restore/history-window",
+          "engine_id": "neon_pg",
+          "engine_name": "Neon Postgres",
+          "tiers": {
+            "free": "Free plan",
+            "launch": "Launch plan",
+            "scale": "Scale plan"
+          }
+        },
+        "render_pg": {
+          "docs_url": "https://render.com/docs/postgresql-backups",
+          "engine_id": "render_pg",
+          "engine_name": "Render Postgres",
+          "tiers": {
+            "free": "Free compute plan",
+            "hobby": "Hobby workspace plan",
+            "pro": "Pro workspace plan"
+          }
+        },
+        "turso": {
+          "docs_url": "https://docs.turso.tech/features/point-in-time-recovery",
+          "engine_id": "turso",
+          "engine_name": "Turso Cloud",
+          "tiers": {
+            "developer": "Developer plan",
+            "free": "Free plan",
+            "pro": "Pro plan",
+            "scaler": "Scaler plan"
+          }
+        }
+      }
+    },
+    "get_counts": {
+      "audit_count": 3,
+      "policy_count": 1,
+      "seat_count": 2,
+      "total_drift_evictions": 0
+    },
+    "get_policy_1": {
+      "active_seat_count": 2,
+      "detection_lag_hours": 48,
+      "distinct_engines_required": true,
+      "effective_required_hours": 168,
+      "enrolled_seat_count": 2,
+      "ever_reached_quorum": true,
+      "governor": "0x1C95Ba0bC5EccCe362eaEb8aD5aD5F60B9604d4f",
+      "min_clean_rpo_hours": 120,
+      "policy_id": 1,
+      "policy_tag": "l2-state-archive",
+      "quorum_ready": true,
+      "required_seats": 2,
+      "status": "QUORUM_ACTIVE"
+    },
+    "is_quorum_ready_1": true,
+    "list_policy_seats_1": [
+      {
+        "attestation_count": 1,
+        "configured_window_hours": 360,
+        "custodian": "0xb667a186714465Bc5F5D1f46bF34b98B6A0870E5",
+        "docs_url": "https://developers.cloudflare.com/d1/reference/time-travel/",
+        "effective_seat_hours": 360,
+        "engine_id": "cloudflare_d1",
+        "engine_name": "Cloudflare D1",
+        "evidence_quote": "30 days on the Workers Paid plan",
+        "latest_audit_id": 1,
+        "latest_verdict": "VERIFIED_ELIGIBLE",
+        "policy_id": 1,
+        "seat_id": 1,
+        "status": "ATTESTED_ACTIVE",
+        "supports_pitr": true,
+        "tier_id": "paid",
+        "unclear_streak": 0,
+        "vendor_max_hours": 720,
+        "vendor_max_unit": "DAYS",
+        "vendor_max_value": 30
+      },
+      {
+        "attestation_count": 2,
+        "configured_window_hours": 360,
+        "custodian": "0xc33b50d0Ef285285cB0cB8185ABBE283B0C35C81",
+        "docs_url": "https://docs.turso.tech/features/point-in-time-recovery",
+        "effective_seat_hours": 360,
+        "engine_id": "turso",
+        "engine_name": "Turso Cloud",
+        "evidence_quote": "Developer, Scaler, and Pro users can restore to any point in time within the last 10, 30, or 90 days, respectively.",
+        "latest_audit_id": 3,
+        "latest_verdict": "VERIFIED_ELIGIBLE",
+        "policy_id": 1,
+        "seat_id": 2,
+        "status": "ATTESTED_ACTIVE",
+        "supports_pitr": true,
+        "tier_id": "scaler",
+        "unclear_streak": 0,
+        "vendor_max_hours": 720,
+        "vendor_max_unit": "DAYS",
+        "vendor_max_value": 30
+      }
+    ],
+    "get_audit_1": {
+      "audit_id": 1,
+      "caller": "0xb667a186714465Bc5F5D1f46bF34b98B6A0870E5",
+      "configured_window_hours": 360,
+      "eligible": true,
+      "engine_id": "cloudflare_d1",
+      "error_kind": "",
+      "evidence_quote": "30 days on the Workers Paid plan",
+      "extraction_status": "OK",
+      "policy_id": 1,
+      "required_window_hours": 168,
+      "seat_id": 1,
+      "supports_pitr": true,
+      "tier_id": "paid",
+      "trigger": "INITIAL_ATTEST",
+      "vendor_max_hours": 720,
+      "vendor_max_unit": "DAYS",
+      "vendor_max_value": 30,
+      "verdict": "VERIFIED_ELIGIBLE"
+    },
+    "get_audit_2": {
+      "audit_id": 2,
+      "caller": "0xc33b50d0Ef285285cB0cB8185ABBE283B0C35C81",
+      "configured_window_hours": 168,
+      "eligible": false,
+      "engine_id": "render_pg",
+      "error_kind": "",
+      "evidence_quote": "Render does not provide recovery capabilities for databases on the Free compute plan. To enable these capabilities, upgrade your compute plan .",
+      "extraction_status": "OK",
+      "policy_id": 1,
+      "required_window_hours": 168,
+      "seat_id": 2,
+      "supports_pitr": false,
+      "tier_id": "free",
+      "trigger": "INITIAL_ATTEST",
+      "vendor_max_hours": 0,
+      "vendor_max_unit": "NONE",
+      "vendor_max_value": 0,
+      "verdict": "PITR_UNSUPPORTED"
+    },
+    "get_audit_3": {
+      "audit_id": 3,
+      "caller": "0xc33b50d0Ef285285cB0cB8185ABBE283B0C35C81",
+      "configured_window_hours": 360,
+      "eligible": true,
+      "engine_id": "turso",
+      "error_kind": "",
+      "evidence_quote": "Developer, Scaler, and Pro users can restore to any point in time within the last 10, 30, or 90 days, respectively.",
+      "extraction_status": "OK",
+      "policy_id": 1,
+      "required_window_hours": 168,
+      "seat_id": 2,
+      "supports_pitr": true,
+      "tier_id": "scaler",
+      "trigger": "INITIAL_ATTEST",
+      "vendor_max_hours": 720,
+      "vendor_max_unit": "DAYS",
+      "vendor_max_value": 30,
+      "verdict": "VERIFIED_ELIGIBLE"
+    }
+  }
+}
